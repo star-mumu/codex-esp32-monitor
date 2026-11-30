@@ -1,0 +1,15 @@
+build/
+managed_components/
+sdkconfig
+sdkconfig.old
+.vscode/
+.codex/
+vendor-codex-monitor/
+vendor-desktop-observer/
+__pycache__/
+*.pyc
+*.log
+host/hook-probe.jsonl
+host/com.codex-monitor.*.plist
+host/hooks-probe.json
+host/global-hooks-probe.json
